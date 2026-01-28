@@ -1,0 +1,44 @@
+name: music_player
+description: Local music player with playlists
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State management
+  provider: ^6.1.1
+  
+  # HTTP requests
+  dio: ^5.4.0
+  
+  # Audio player
+  just_audio: ^0.10.5
+  audio_session: ^0.2.2
+  
+  # File picker
+  file_picker: ^8.0.0
+  
+  # Permissions
+  permission_handler: ^12.0.1
+  
+  # Secure storage for JWT
+  flutter_secure_storage: ^10.0.0
+  
+  # UI
+  cupertino_icons: ^1.0.2
+  
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
